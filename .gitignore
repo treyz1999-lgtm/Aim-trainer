@@ -2,3 +2,6 @@ __pycache__/
 *.py[cod]
 .venv/
 assets/audio/background.mp3
+
+# Evidence helper caches
+tools/__pycache__/
